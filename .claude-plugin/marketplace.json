@@ -1,0 +1,14 @@
+{
+  "name": "rinato-studio",
+  "owner": {
+    "name": "Rinato Studio",
+    "url": "https://rinato.studio"
+  },
+  "plugins": [
+    {
+      "name": "rinato-guard",
+      "source": "./",
+      "description": "Security review skill for the logic and trust-boundary bugs that scanners miss, with root-cause fixes and regression tests."
+    }
+  ]
+}
